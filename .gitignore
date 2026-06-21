@@ -1,0 +1,7 @@
+*~
+\#*\#
+/video-downloader_*.snap
+/po/*.mo
+__pycache__/
+_build/
+*.pyc
